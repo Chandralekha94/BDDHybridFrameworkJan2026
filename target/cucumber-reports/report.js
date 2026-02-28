@@ -1,306 +1,127 @@
-$(document).ready(function() {var formatter = new CucumberHTML.DOMFormatter($('.cucumber-report'));formatter.uri("EmployeeCRUD.feature");
+$(document).ready(function() {var formatter = new CucumberHTML.DOMFormatter($('.cucumber-report'));formatter.uri("DashboardWidgets.feature");
 formatter.feature({
   "line": 1,
-  "name": "Employee CRUD and Search Operations",
+  "name": "Dashboard Widget Tests",
   "description": "",
-  "id": "employee-crud-and-search-operations",
+  "id": "dashboard-widget-tests",
   "keyword": "Feature"
 });
-formatter.scenarioOutline({
-  "line": 4,
-  "name": "I am able to add edit and search and delete the  employee",
-  "description": "",
-  "id": "employee-crud-and-search-operations;i-am-able-to-add-edit-and-search-and-delete-the--employee",
-  "type": "scenario_outline",
-  "keyword": "Scenario Outline",
-  "tags": [
-    {
-      "line": 3,
-      "name": "@EmployeeCRUD"
-    }
-  ]
-});
-formatter.step({
-  "line": 6,
-  "name": "Navigate to PIM after log in with Admin user",
-  "keyword": "Given "
-});
-formatter.step({
-  "line": 7,
-  "name": "I Add employee with  first name as \"\u003cfName\u003e\" and mname as \"\u003cmName\u003e\" and lName as \"\u003cLname\u003e\"",
-  "keyword": "When "
-});
-formatter.step({
-  "line": 8,
-  "name": "I  verify employeeAdded in list with  first name as \"\u003cfName\u003e\" and mname as \"\u003cmName\u003e\" and lName as \"\u003cLname\u003e\"",
-  "keyword": "Then "
-});
-formatter.step({
-  "line": 9,
-  "name": "I click on Edit button and update below values and save the Data",
-  "rows": [
-    {
-      "cells": [
-        "updatefNamevalue",
-        "1"
-      ],
-      "line": 10
-    },
-    {
-      "cells": [
-        "updatedmName",
-        "1"
-      ],
-      "line": 11
-    },
-    {
-      "cells": [
-        "updatedLname",
-        "1"
-      ],
-      "line": 12
-    }
-  ],
-  "keyword": "When "
-});
-formatter.step({
-  "line": 13,
-  "name": "I search the employee and ensure that it is searched using below values",
-  "rows": [
-    {
-      "cells": [
-        "updatefNamevalue",
-        "AutUserFname1"
-      ],
-      "line": 14
-    },
-    {
-      "cells": [
-        "updatedmName",
-        "AutUserMname1"
-      ],
-      "line": 15
-    }
-  ],
-  "keyword": "Then "
-});
-formatter.step({
-  "line": 16,
-  "name": "I select and Delete the Updated Employee and verify employee is not  in search result",
-  "keyword": "And "
-});
-formatter.examples({
-  "line": 18,
-  "name": "",
-  "description": "",
-  "id": "employee-crud-and-search-operations;i-am-able-to-add-edit-and-search-and-delete-the--employee;",
-  "rows": [
-    {
-      "cells": [
-        "fName",
-        "mName",
-        "Lname"
-      ],
-      "line": 19,
-      "id": "employee-crud-and-search-operations;i-am-able-to-add-edit-and-search-and-delete-the--employee;;1"
-    },
-    {
-      "cells": [
-        "AutUserFname",
-        "AutUserMname",
-        "AutUserLname"
-      ],
-      "line": 20,
-      "id": "employee-crud-and-search-operations;i-am-able-to-add-edit-and-search-and-delete-the--employee;;2"
-    }
-  ],
-  "keyword": "Examples"
+formatter.before({
+  "duration": 272700,
+  "status": "passed"
 });
 formatter.before({
-  "duration": 160500,
+  "duration": 117800,
   "status": "passed"
 });
 formatter.scenario({
-  "line": 20,
-  "name": "I am able to add edit and search and delete the  employee",
+  "line": 4,
+  "name": "I am able to view correct information at Time at Work widget",
   "description": "",
-  "id": "employee-crud-and-search-operations;i-am-able-to-add-edit-and-search-and-delete-the--employee;;2",
+  "id": "dashboard-widget-tests;i-am-able-to-view-correct-information-at-time-at-work-widget",
   "type": "scenario",
-  "keyword": "Scenario Outline",
+  "keyword": "Scenario",
   "tags": [
     {
       "line": 3,
-      "name": "@EmployeeCRUD"
+      "name": "@DashboardTimeWidget"
     }
   ]
 });
 formatter.step({
-  "line": 6,
-  "name": "Navigate to PIM after log in with Admin user",
+  "line": 5,
+  "name": "I log in with Admin user and I am at Dashboard Page",
   "keyword": "Given "
 });
 formatter.step({
-  "line": 7,
-  "name": "I Add employee with  first name as \"AutUserFname\" and mname as \"AutUserMname\" and lName as \"AutUserLname\"",
-  "matchedColumns": [
-    0,
-    1,
-    2
-  ],
+  "line": 6,
+  "name": "I view the Time at work widget at Dashboard Page",
   "keyword": "When "
 });
 formatter.step({
-  "line": 8,
-  "name": "I  verify employeeAdded in list with  first name as \"AutUserFname\" and mname as \"AutUserMname\" and lName as \"AutUserLname\"",
-  "matchedColumns": [
-    0,
-    1,
-    2
-  ],
-  "keyword": "Then "
-});
-formatter.step({
-  "line": 9,
-  "name": "I click on Edit button and update below values and save the Data",
+  "line": 7,
+  "name": "I check below values from the widget showing correct values",
   "rows": [
     {
       "cells": [
-        "updatefNamevalue",
-        "1"
+        "WidgetInfoTitle",
+        "ExpectedValue"
+      ],
+      "line": 8
+    },
+    {
+      "cells": [
+        "WidgetTitle",
+        "Time at Work"
+      ],
+      "line": 9
+    },
+    {
+      "cells": [
+        "lastpunchedinTime",
+        "Not Punched In"
       ],
       "line": 10
     },
     {
       "cells": [
-        "updatedmName",
-        "1"
+        "currentTime",
+        "0h 0m Today"
       ],
       "line": 11
     },
     {
       "cells": [
-        "updatedLname",
-        "1"
+        "CurrentWeekspan",
+        "Feb 23 - Mar 01"
       ],
       "line": 12
-    }
-  ],
-  "keyword": "When "
-});
-formatter.step({
-  "line": 13,
-  "name": "I search the employee and ensure that it is searched using below values",
-  "rows": [
-    {
-      "cells": [
-        "updatefNamevalue",
-        "AutUserFname1"
-      ],
-      "line": 14
     },
     {
       "cells": [
-        "updatedmName",
-        "AutUserMname1"
+        "TotalWeekHoursmins",
+        "0h 0m"
       ],
-      "line": 15
+      "line": 13
     }
   ],
   "keyword": "Then "
 });
-formatter.step({
-  "line": 16,
-  "name": "I select and Delete the Updated Employee and verify employee is not  in search result",
-  "keyword": "And "
-});
 formatter.match({
-  "location": "EmployeeCRUDSteps.navigate_to_PIM_after_log_in_with_Admin_user()"
+  "location": "DashboardCRUDSteps.i_log_in_with_Admin_user_and_I_am_at_Dashboard_Page()"
 });
 formatter.write("Launching the application URL");
 formatter.embedding("image/png", "embedded0.png");
 formatter.write("logging in to the application");
 formatter.embedding("image/png", "embedded1.png");
-formatter.write("Navigating to the PIM Page");
+formatter.result({
+  "duration": 17980910600,
+  "status": "passed"
+});
+formatter.match({
+  "location": "DashboardCRUDSteps.i_view_the_Time_at_work_widget_at_Dashboard_Page()"
+});
+formatter.write("veryfying the title of the widget");
 formatter.embedding("image/png", "embedded2.png");
 formatter.result({
-  "duration": 20231296700,
+  "duration": 6059735000,
   "status": "passed"
 });
 formatter.match({
-  "arguments": [
-    {
-      "val": "AutUserFname",
-      "offset": 36
-    },
-    {
-      "val": "AutUserMname",
-      "offset": 64
-    },
-    {
-      "val": "AutUserLname",
-      "offset": 92
-    }
-  ],
-  "location": "EmployeeCRUDSteps.i_Add_employee_with_first_name_as_and_mname_as_and_lName_as(String,String,String)"
+  "location": "DashboardCRUDSteps.i_check_below_values_from_the_widget_showing_correct_values(DataTable)"
 });
-formatter.write("Adding Employee");
-formatter.embedding("image/png", "embedded3.png");
 formatter.result({
-  "duration": 15887140000,
-  "status": "passed"
-});
-formatter.match({
-  "arguments": [
-    {
-      "val": "AutUserFname",
-      "offset": 53
-    },
-    {
-      "val": "AutUserMname",
-      "offset": 81
-    },
-    {
-      "val": "AutUserLname",
-      "offset": 109
-    }
-  ],
-  "location": "EmployeeCRUDSteps.i_verify_employeeAdded_in_list_with_first_name_as_and_mname_as_and_lName_as(String,String,String)"
-});
-formatter.write("Searching the newly added employee");
-formatter.embedding("image/png", "embedded4.png");
-formatter.result({
-  "duration": 16358026000,
-  "status": "passed"
-});
-formatter.match({
-  "location": "EmployeeCRUDSteps.i_click_on_Edit_button_and_update_below_values_and_save_the_Data(DataTable)"
-});
-formatter.write("Searching the newly added employee");
-formatter.embedding("image/png", "embedded5.png");
-formatter.result({
-  "duration": 19423417100,
-  "status": "passed"
-});
-formatter.match({
-  "location": "EmployeeCRUDSteps.i_search_the_employee_and_ensure_that_it_is_searched_using_below_values(DataTable)"
-});
-formatter.write("Ignoring this step");
-formatter.result({
-  "duration": 296500,
-  "status": "passed"
-});
-formatter.match({
-  "location": "EmployeeCRUDSteps.i_select_and_Delete_the_Updated_Employee_and_verify_employee_is_not_in_search_result()"
-});
-formatter.write("Deleting newly added emp");
-formatter.embedding("image/png", "embedded6.png");
-formatter.result({
-  "duration": 12354610900,
+  "duration": 1461331100,
   "status": "passed"
 });
 formatter.write("closing the application");
 formatter.after({
-  "duration": 5816762200,
+  "duration": 6056134300,
+  "status": "passed"
+});
+formatter.write("closing the application");
+formatter.after({
+  "duration": 5003790600,
   "status": "passed"
 });
 });
